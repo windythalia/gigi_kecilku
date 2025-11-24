@@ -1,0 +1,594 @@
+/*
+=================================================
+GIGI KECILKU LANDING PAGE - MOBILE FIRST STYLESHEET
+=================================================
+*/
+
+/* 1. BASE STYLES & FONT (Berlaku untuk SEMUA ukuran layar) */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f8ff; /* Light, calming blue */
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px; /* Padding yang cukup untuk layar kecil */
+}
+
+/* HEADER & NAVIGATION */
+header {
+    background-color: #ffffff;
+    padding: 15px 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.logo {
+    font-size: 1.5em; /* Lebih kecil untuk mobile */
+    font-weight: 700;
+    color: #4682b4;
+}
+
+/* 2. HERO SECTION (Fokus Mobile: Ukuran Font Lebih Kecil, Padding Ramping) */
+.hero {
+    background: linear-gradient(135deg, #a8d5e5, #f0f8ff);
+    padding: 50px 0; /* Padding lebih kecil di mobile */
+    text-align: center;
+    border-bottom-left-radius: 50% 5%; 
+    border-bottom-right-radius: 50% 5%;
+    position: relative;
+    overflow: hidden;
+}
+.hero h1 {
+    font-size: 2.2em; /* Ukuran font H1 untuk mobile */
+    color: #1e90ff; 
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+.hero p {
+    font-size: 1em; /* Ukuran font P untuk mobile */
+    color: #555;
+    max-width: 100%;
+    margin: 0 auto 25px;
+}
+.hero-img {
+    width: 90%; /* Mengisi hampir seluruh lebar mobile */
+    max-width: 300px;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* CTA BUTTON */
+.cta-button {
+    display: block; /* Tombol menjadi full width di mobile */
+    width: 80%;
+    margin: 15px auto;
+    background-color: #ffd700; 
+    color: #333;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1em;
+    transition: background-color 0.3s, transform 0.3s;
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.4);
+}
+.cta-button:hover {
+    background-color: #ffc700;
+    transform: translateY(-1px);
+}
+
+/* FEATURES SECTION (Menggunakan Flexbox Column untuk Mobile) */
+.features {
+    padding: 50px 0;
+    text-align: center;
+    background-color: #ffffff;
+}
+.features h2 {
+    font-size: 1.8em; 
+    color: #4682b4;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+.feature-grid {
+    display: flex;
+    flex-direction: column; /* Mengubah menjadi kolom untuk mobile */
+    gap: 20px;
+    justify-content: center;
+}
+.feature-item {
+    background: #fffafa; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    width: 100%; /* Lebar penuh di mobile */
+    text-align: left;
+    transition: transform 0.3s;
+}
+.feature-item:hover {
+    transform: none; /* Menonaktifkan efek hover yang mengganggu di mobile */
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+.icon {
+    font-size: 1.8em;
+    color: #ff6347;
+    margin-bottom: 10px;
+}
+.feature-item h3 {
+    color: #36a420; 
+    margin-top: 0;
+    font-size: 1.2em;
+}
+
+/* TESTIMONIALS SECTION */
+.testimonials {
+    background-color: #e0ffff;
+    padding: 40px 0;
+    text-align: center;
+}
+.testimonials h2 {
+    font-size: 1.8em; 
+}
+.testimonial-card {
+    padding: 20px;
+    max-width: 90%;
+    margin: 20px auto;
+}
+.quote {
+    font-size: 1em;
+}
+
+/* FINAL CTA SECTION */
+.final-cta {
+    background-color: #f0f8ff; 
+    padding: 40px 0;
+    text-align: center;
+}
+.final-cta h2 {
+    font-size: 1.8em;
+    color: #1e90ff;
+    margin-bottom: 10px;
+}
+.final-cta p {
+    margin-bottom: 30px;
+    font-size: 1em;
+}
+
+/* FOOTER */
+footer {
+    background-color: #4682b4;
+    color: #ffffff;
+    padding: 30px 0;
+    font-size: 0.9em;
+}
+
+
+/* 3. MEDIA QUERY (Untuk layar Tablet/Desktop yang LEBIH BESAR dari 768px) */
+/* Aturan di bawah ini akan MENGGANTIKAN aturan mobile di atas, hanya jika layar lebih besar */
+@media (min-width: 768px) {
+    
+    .hero {
+        padding: 80px 0;
+    }
+    .hero h1 {
+        font-size: 3em; /* Ukuran font H1 dikembalikan ke desktop */
+    }
+    .hero p {
+        font-size: 1.3em;
+        max-width: 600px;
+    }
+    .hero-img {
+        max-width: 350px;
+    }
+
+    /* CTA Button (dikembalikan ke inline/tidak full width) */
+    .cta-button {
+        display: inline-block;
+        width: auto;
+        padding: 15px 35px;
+    }
+
+    /* Feature Grid (dikembalikan ke tata letak kolom) */
+    .feature-grid {
+        flex-direction: row; 
+        gap: 30px;
+    }
+    .feature-item {
+        width: calc(33% - 20px); /* Tiga kolom per baris */
+        padding: 30px;
+        text-align: left;
+    }
+    
+    /* Padding dan margin untuk desktop */
+    .features {
+        padding: 80px 0;
+    }
+    .testimonials {
+        padding: 60px 0;
+    }
+    .final-cta {
+        padding: 50px 0;
+    }
+}
+
+.login-link {
+    text-decoration: none;
+    color: #4682b4; /* Warna biru profesional */
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    font-size: 1em;
+}
+
+.login-link:hover {
+    background-color: #e0ffff; /* Background light cyan saat di-hover */
+}
+
+/* Responsif untuk Tautan Login (Jika perlu disesuaikan di mobile) */
+@media (max-width: 768px) {
+    .login-link {
+        font-size: 0.9em;
+        padding: 5px 10px;
+    }
+}
+
+/*
+=================================================
+GAYA KHUSUS HALAMAN LOGIN
+=================================================
+*/
+
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f8ff;
+    padding: 20px;
+}
+.login-box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+.login-box h2 {
+    color: #4682b4;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #555;
+}
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+.submit-button {
+    /* Menggunakan styling yang mirip dengan CTA button */
+    background-color: #ffd700; 
+    color: #333;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+.submit-button:hover {
+    background-color: #ffc700;
+}
+.back-link {
+    display: block;
+    margin-top: 20px;
+    color: #1e90ff;
+    text-decoration: none;
+}
+/* Style untuk Pesan Error */
+.error-message {
+    color: #ff6347; 
+    font-size: 0.9em;
+    margin-top: 5px; 
+    margin-bottom: 0;
+    text-align: left;
+    display: none; 
+}
+
+/*
+=================================================
+GAYA DASHBOARD (Lanjutan dari style.css)
+=================================================
+*/
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR & NAVIGASI */
+.sidebar {
+    width: 250px;
+    background-color: #ffffff;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.logo-brand {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #4682b4;
+    padding: 0 20px 30px;
+    display: flex;
+    align-items: center;
+}
+.app-logo-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.main-nav li a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #555;
+    transition: background-color 0.2s;
+}
+.main-nav li a i {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+.main-nav li.active a,
+.main-nav li a:hover {
+    background-color: #e0ffff;
+    color: #1e90ff;
+    border-right: 4px solid #1e90ff;
+}
+.logout-section {
+    padding: 20px;
+    border-top: 1px solid #eee;
+}
+.logout-link {
+    display: block;
+    text-decoration: none;
+    color: #ff6347;
+    font-weight: 600;
+}
+
+/* KONTEN UTAMA */
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+    background-color: #f0f8ff; /* Sama dengan body background */
+}
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.dashboard-header h1 {
+    font-size: 2em;
+    color: #333;
+}
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.child-info {
+    font-size: 1em;
+    color: #555;
+}
+.profile-button {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* KARTU RINGKASAN */
+.summary-cards {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+    flex-wrap: wrap; /* Responsif */
+}
+.card {
+    flex: 1;
+    min-width: 200px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+.card .count {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin: 5px 0;
+}
+.card .label {
+    font-size: 0.9em;
+    color: #777;
+}
+.icon-small {
+    font-size: 1.5em;
+}
+
+/* Warna Kartu */
+.card-blue { border-left: 5px solid #1e90ff; color: #1e90ff; }
+.card-green { border-left: 5px solid #36a420; color: #36a420; }
+.card-red { border-left: 5px solid #ff6347; color: #ff6347; }
+.card-grey { border-left: 5px solid #aaa; color: #aaa; }
+
+/* PETA GIGI INTERAKTIF */
+.tooth-map-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+.tooth-map-container h2 {
+    margin-top: 0;
+    color: #4682b4;
+}
+.tooth-map {
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+}
+.jaw-title {
+    display: block;
+    font-weight: 600;
+    margin: 10px 0;
+    color: #555;
+}
+.jaw-divider {
+    border: none;
+    border-top: 2px dashed #ccc;
+    margin: 40px 0;
+}
+.tooth-row {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* Gigi Individu */
+.tooth {
+    width: 35px;
+    height: 45px;
+    line-height: 45px;
+    text-align: center;
+    background-color: #e0ffff; /* Default: Belum Tumbuh */
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s, transform 0.1s;
+    user-select: none;
+    color: #4682b4;
+    border: 1px solid #a8d5e5;
+}
+.tooth:hover {
+    transform: scale(1.05);
+}
+
+/* Status Gigi */
+.tooth.status-grown {
+    background-color: #90ee90; /* Hijau Muda: Sudah Tumbuh */
+    color: #36a420;
+}
+.tooth.status-lost {
+    background-color: #ffb6c1; /* Pink Muda: Sudah Copot */
+    color: #ff6347;
+    opacity: 0.5; /* Agak transparan menandakan sudah copot */
+}
+.tooth.active {
+    border: 3px solid #ffd700; /* Kuning Cerah saat dipilih */
+}
+
+/* Detail Box */
+.detail-box {
+    margin-top: 40px;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    display: none; /* Awalnya disembunyikan oleh JS */
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.status-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.btn-tumbuh {
+    background-color: #36a420;
+    color: white;
+}
+.btn-copot {
+    background-color: #ff6347;
+    color: white;
+}
+
+/* RESPONSIVE DESIGN DASHBOARD (untuk perangkat kecil) */
+@media (max-width: 900px) {
+    .sidebar {
+        width: 80px; /* Menyembunyikan label, hanya ikon */
+    }
+    .sidebar .logo-brand,
+    .sidebar .logout-link {
+        font-size: 0; /* Sembunyikan teks */
+        padding: 15px 0;
+        text-align: center;
+    }
+    .main-nav li a span {
+        display: none; /* Sembunyikan label teks */
+    }
+    .main-nav li a i {
+        margin-right: 0;
+    }
+    .main-content {
+        padding: 15px;
+    }
+    .summary-cards .card {
+        min-width: 45%; /* Dua kartu per baris */
+    }
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+@media (max-width: 550px) {
+    .summary-cards {
+        flex-direction: column; /* Satu kartu per baris */
+    }
+    .sidebar {
+        display: none; /* Sembunyikan sidebar di layar sangat kecil */
+    }
+    .app-container {
+        display: block;
+    }
+}

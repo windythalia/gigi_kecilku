@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Gigi Kecilku</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <aside class="sidebar">
+            <div class="logo-brand">
+                <img src="https://via.placeholder.com/30/4682B4?text=G" alt="Logo" class="app-logo-icon">
+                GigiKecil
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li class="active"><a href="dashboard.html"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> Catatan Gigi</a></li>
+                    <li><a href="#"><i class="fas fa-graduation-cap"></i> Edukasi</a></li>
+                    <li><a href="#"><i class="fas fa-clinic-medical"></i> Direktori Klinik</a></li>
+                    <li><a href="#"><i class="fas fa-bell"></i> Notifikasi</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Pengaturan</a></li>
+                </ul>
+            </nav>
+            <div class="logout-section">
+                <a href="index.html" class="logout-link"><i class="fas fa-sign-out-alt"></i> Keluar</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="dashboard-header">
+                <h1>Dashboard</h1>
+                <div class="user-profile">
+                    <span class="child-info">Salma - 1 Tahun 3 Bulan</span>
+                    <button class="profile-button">
+                        <i class="fas fa-user-circle"></i> Salma <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </header>
+
+            <section class="summary-cards">
+                <div class="card card-blue">
+                    <i class="fas fa-tooth icon-small"></i>
+                    <p class="count">20</p>
+                    <p class="label">Total Gigi Susu</p>
+                </div>
+                <div class="card card-green">
+                    <i class="fas fa-tooth icon-small"></i>
+                    <p class="count">7</p>
+                    <p class="label">Sudah Tumbuh</p>
+                </div>
+                <div class="card card-red">
+                    <i class="fas fa-tooth icon-small"></i>
+                    <p class="count">0</p>
+                    <p class="label">Sudah Copot</p>
+                </div>
+                <div class="card card-grey">
+                    <i class="fas fa-tooth icon-small"></i>
+                    <p class="count">13</p>
+                    <p class="label">Belum Tumbuh</p>
+                </div>
+            </section>
+
+            <section class="tooth-map-container">
+                <h2>Peta Gigi Interaktif</h2>
+                <p class="sub-heading">Klik pada gigi untuk update status</p>
+
+                <div class="tooth-map">
+                    <div class="jaw top-jaw">
+                        <span class="jaw-title">Rahang Atas</span>
+                        <div class="tooth-row" id="topJaw">
+                            </div>
+                    </div>
+                    
+                    <hr class="jaw-divider">
+
+                    <div class="jaw bottom-jaw">
+                        <div class="tooth-row" id="bottomJaw">
+                            </div>
+                        <span class="jaw-title">Rahang Bawah</span>
+                    </div>
+
+                    <div id="tooth-detail" class="detail-box">
+                        <p id="detail-name"></p>
+                        <button id="btn-tumbuh" class="status-btn btn-tumbuh">Tandai Tumbuh</button>
+                        <button id="btn-copot" class="status-btn btn-copot" disabled>Tandai Copot</button>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
